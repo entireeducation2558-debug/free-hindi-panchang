@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>हिन्दी पंचांग – आज का पंचांग, तिथि और शुभ मुहूर्त</title>
+  <meta name="description" content="आज का हिन्दी पंचांग, तिथि, नक्षत्र, योग, करण, सूर्योदय-सूर्यास्त और शुभ-अशुभ समय जानें।">
+  <meta name="robots" content="index,follow"><link rel="canonical" href="https://YOUR-DOMAIN.example/">
+  <meta property="og:title" content="हिन्दी पंचांग"><meta property="og:description" content="दैनिक पंचांग और भारतीय कैलेंडर की जानकारी।"><meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Rozha+One&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"हिन्दी पंचांग","applicationCategory":"LifestyleApplication","operatingSystem":"Any","inLanguage":"hi","description":"दैनिक हिन्दू पंचांग और कैलेंडर जानकारी"}</script>
+</head>
+<body>
+<div data-site-header></div>
+<main>
+<section class="hero"><div class="container"><span class="eyebrow">॥ शुभम् भवतु ॥ · DAILY PANCHANG</span><h1>दैनिक हिन्दू पंचांग एवं शुभ मुहूर्त</h1><p>अपना शहर और तारीख चुनकर पंचांग के पाँच अंग, सूर्योदय-सूर्यास्त तथा पारंपरिक समय देखें।</p>
+<div class="panel calculator"><div class="date-controls"><button class="btn light" id="prevDay">← पिछला दिन</button><button class="btn light" id="todayBtn">आज</button><button class="btn light" id="nextDay">अगला दिन →</button></div>
+<label>दिनांक<input id="dateInput" type="date"></label><label>शहर<select id="cityInput"></select></label><button class="btn primary" id="calculateBtn">पंचांग देखें</button></div>
+<p class="fineprint">ध्यान दें: यह वेबसाइट सामान्य जानकारी देती है। सटीक धार्मिक निर्णय के लिए स्थानीय प्रमाणित पंचांग से पुष्टि करें।</p></div></section>
+<div class="container content">
+<div class="ad-slot" aria-label="विज्ञापन स्थान">विज्ञापन स्थान</div>
+<section id="panchang"><div class="section-head"><div><span class="eyebrow">TODAY'S PANCHANG</span><h2>आज का पंचांग</h2></div><span id="selectedLabel" class="muted"></span></div>
+<div class="panel summary"><div class="summary-top"><div><div id="cityLabel">नई दिल्ली</div><h2 id="dateHindi">—</h2><p id="samvat">—</p></div><div class="align-right"><small>हिन्दू मास · पक्ष</small><h3 id="monthPaksha">—</h3><p id="season">—</p></div></div>
+<div class="sun-grid" id="sunMoon"></div><div class="summary-bottom"><span id="festivalNote">विशेष व्रत/पर्व: —</span><button class="btn light" id="copyBtn">पंचांग कॉपी करें</button></div></div>
+<h3 class="subheading">पंचांग के पाँच अंग</h3><div class="grid cards" id="angaGrid"></div>
+</section>
+<div class="ad-slot">विज्ञापन स्थान</div>
+<section id="muhurat"><h2>शुभ एवं अशुभ काल</h2><div class="grid two" id="muhuratGrid"></div></section>
+<section id="choghadiya"><h2>दिन का चौघड़िया</h2><p class="muted">दिन के आठ भागों का सामान्य पारंपरिक वर्गीकरण। समय सूर्योदय और सूर्यास्त पर निर्भर करता है।</p><div class="grid choghadiya-grid" id="choghadiyaGrid"></div></section>
+<section id="festivals"><h2>व्रत एवं त्योहार २०२६</h2><p class="muted">सूची में दी गई तारीखें संदर्भ हेतु हैं; स्थान और परंपरा के अनुसार अंतर संभव है।</p><div class="grid cards" id="festivalGrid"></div></section>
+<section id="rashifal"><h2>द्वादश राशियाँ</h2><div class="grid zodiac-grid" id="zodiacGrid"></div></section>
+<div class="ad-slot">विज्ञापन स्थान</div>
+<section class="grid two"><article class="panel article"><h2>हिन्दू कैलेंडर एवं विक्रम संवत</h2><p>हिन्दू पंचांग सूर्य और चन्द्रमा की गति पर आधारित पारंपरिक काल-गणना प्रणाली है। इसके पाँच मुख्य अंग तिथि, वार, नक्षत्र, योग और करण हैं। चन्द्र मास, पक्ष और ऋतु के माध्यम से समय तथा पर्वों को समझा जाता है।</p><p>विक्रम संवत भारत में प्रचलित पारंपरिक संवतों में से एक है। वर्षारम्भ और मास-गणना की परंपरा क्षेत्र के अनुसार अलग हो सकती है।</p></article><article class="panel article"><h2>पंचांग ज्ञान कोष</h2><h3>तिथि क्या है?</h3><p>सूर्य और चन्द्रमा के देशांतर का अंतर प्रत्येक १२ अंश बढ़ने पर तिथि बदलती है।</p><h3>नक्षत्र क्या है?</h3><p>चन्द्रमा जिस नक्षत्र खंड में स्थित होता है, वही उस समय का नक्षत्र कहलाता है।</p><h3>राहुकाल क्या है?</h3><p>दिन की अवधि को आठ भागों में बाँटकर वार के अनुसार राहुकाल का समय निकाला जाता है।</p></article></section>
+</div></main>
+<div data-site-footer></div><div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="assets/js/site.js"></script><script src="assets/js/panchang.js"></script>
+</body></html>
